@@ -5,7 +5,7 @@
   "short_name": "Goldeneye",
   "author": "Tessa Rhinehart",
   "description": "Look up bird species by 4-letter alpha code or common name.",
-  "version": "3.0",
+  "version": "3.1",
 
   "icons": {
     "16": "resources/icon16.png",

@@ -1,0 +1,166 @@
+code,former_name,formerly_used_by
+AKEP,Akepa,BBL
+ANEU,Antillean Euphonia,IBP/BBL
+ANMA,Antillean Mango,IBP/BBL
+ATHU,Amethyst-throated Hummingbird,IBP
+AUSH,Audubon's Shearwater,IBP/BBL
+BADO,Barred Owl,IBP
+BANO,Barn Owl,IBP
+BBPA,Black-billed Parrot,IBP
+BCRM,Blue-crowned Manakin,IBP
+BDOW,Barred Owl,BBL
+BGRA,Blue-black Grassquit,IBP
+BHEA,Black-headed Antthrush,IBP
+BHOA,Black-hooded Antshrike,IBP
+BHPA,Black-headed Parakeet,BBL
+BLGD,Blue Ground-Dove,IBP
+BLUH,Blue-throated Hummingbird,BBL
+BNOW,Barn Owl,BBL
+BRUW,Black-rumped Waxbill,IBP
+BTAH,Broad-tailed Hummingbird,IBP
+BTAT,Black-tailed Trogon,IBP
+BTFG,Buff-throated Foliage-gleaner,IBP
+BTGD,Black-tailed Godwit,IBP
+BTGU,Band-tailed Gull,BBL
+BTHH,Blue-throated Hummingbird,IBP
+BTHT,Black-throated Trogon,IBP
+BTLH,Blue-tailed Hummingbird,IBP
+BTLH,Broad-tailed Hummingbird,BBL
+BUDG,Budgerigar,IBP
+CAEG,Cattle Egret,IBP/BBL
+CAPE,Cape Petrel,BBL
+CHCO,Cherry-head Conure,BBL
+CHET,Cherrie's Tanager,IBP
+CHOT,Choco Tapaculo,IBP
+CHRE,Common/Hoary Redpoll,IBP
+COCF,Cocos Flycatcher,IBP
+COHM,Common House-Martin,IBP
+COLR,Collared Redstart,IBP
+CPAK,Cuban Parakeet,IBP
+CPAT,Cuban Parrot,IBP
+CRTE,Crested Tern,BBL
+CTAN,Checker-throated Antwren,IBP
+DUSS,Dusky Seaside-Sparrow,IBP
+EHOB,Eurasian Hobby,IBP
+EHOO,Eurasian Hoopoe,IBP
+EURS,Eurasian Spoonbill,IBP
+FATE,Falcated Teal,BBL
+FEPE,Fea's Petrel,IBP
+GANI,Greater Antillean Nightjar,IBP
+GBLH,Great Black Hawk,IBP
+GJAC,Great Jacamar,IBP
+GMKI,Guam Micronesian Kingfisher,BBL
+GOCF,Golden-crowned Flycatcher,IBP
+GRAJ,Gray Jay,IBP/BBL
+GRAS,Grayish Saltator,IBP
+GREA,Greater Akialoa,BBL
+GREG,Great Egret,IBP/BBL
+GREJ,Green Jay,IBP/BBL
+GRWR,Grass Wren,IBP
+GVIO,Green Violetear,BBL
+GWPE,Great-winged Petrel,IBP
+HALH,Harlan's Hawk,IBP
+HASH,Harris's Hawk,IBP
+HEEG,Heermann's Gull,IBP/BBL
+HERG,Herring Gull,IBP/BBL
+HOCR,Hooded Crow,IBP
+HOWR,House Wren,IBP/BBL
+HPAK,Hispaniolan Parakeet,IBP
+HPAT,Hispaniolan Parrot,IBP
+HPRT,Hispaniolan Parrot,BBL
+IMPA,Imperial Parrot,IBP
+INEG,Intermediate Egret,IBP
+JAWE,Japanese White-eye,IBP/BBL
+LCPA,Lilac-crowned Parrot,IBP
+LERE,Lesser Redpoll,IBP
+LRSP,Lesser Sand-Plover,BBL
+LSAP,Lesser Sand-Plover,IBP
+LTSA,Long-tailed Sabrewing,IBP
+LTWO,Long-tailed Woodcreeper,IBP
+MAGU,Magellan Gull,BBL
+MAHU,Magnificent Hummingbird,BBL
+MAWR,Marsh Wren,IBP/BBL
+MAYE,Masked Yellowthroat,IBP
+MCLO,McCown's Longspur,IBP/BBL
+MEAP,Mealy Parrot,IBP
+MEGU,Mew Gull,IBP/BBL
+MEXP,Mexican Parrotlet,IBP
+MGSW,Mariana Gray Swiftlet,BBL
+MICK,Micronesian Kingfisher,BBL
+MIHO,Micronesian Honeyeater,BBL
+NOGO,Northern Goshawk,IBP/BBL
+OLFL,Olivaceous Flatbill,IBP
+OWPA,Orange-winged Parrot,BBL
+PACR,Palm Crow,IBP
+PALT,Palm Tanager,IBP
+PARE,Painted Redstart,IBP/BBL
+PAST,Passerini's Tanager,IBP
+PATY,Paltry Tyrannulet,IBP
+PLXE,Plain Xenops,IBP
+PRPA,Puerto Rican Parrot,BBL
+PRPK,Puerto Rican Parakeet,IBP
+PRPO,Puerto Rican Parrot,IBP
+PRSO,Puerto Rican Screech-Owl,IBP/BBL
+RBBL,Red-breasted Blackbird,IBP
+RCMO,Russet-crowned Motmot,IBP
+RCPA,Red-crowned Parrot,IBP/BBL
+RLPA,Red-lored Parrot,IBP
+RLTH,Red-legged Thrush,IBP/BBL
+RLTY,Rough-legged Tyrannulet,IBP
+RNAW,Rufous-naped Wren,IBP
+RNPA,Red-necked Parrot,IBP
+ROAL,Royal Albatross,BBL
+ROFL,Royal Flycatcher,IBP
+RSTO,Rufous-sided Towhee,IBP
+RUFA,Rufous Fantail,BBL
+RWAN,Rufous-winged Antwren,IBP
+SBBG,Southern Black-backed Gull,BBL
+SBSW,Spot-breasted Wren,IBP
+SHAL,Shy Albatross,BBL
+SHWR,Sooty-headed Wren,IBP
+SLAR,Slate-throated Redstart,BBL
+SLPA,St. Lucia Parrot,IBP
+SOBT,Southern Beardless-Tyrannulet,IBP
+SOHW,Southern House-Wren,IBP
+SPBO,Spot-bellied Bobwhite,IBP
+SPNT,Spotted Nightingale-Thrush,IBP
+SQCU,Squirrel Cuckoo,IBP
+SRTA,Sulphur-rumped Tanager,IBP
+SRTS,Short-tailed Shearwater,IBP
+STON,Stonechat,IBP
+STRE,Slate-throated Redstart,IBP
+STRM,Streamertail,IBP
+STTS,Stub-tailed Spadebill,IBP
+SVHU,Steely-vented Hummingbird,IBP
+SVPA,St. Vincent Parrot,IBP
+TCGR,Tawny-crowned Greenlet,IBP
+TRGN,Tropical Gnatcatcher,IBP
+TUFL,Tufted Flycatcher,IBP
+UEFL,Unidentified Empidonax Flycatcher,IBP
+UNFL,Unidentified Flycatcher,IBP
+UNRE,Unidentified Common/Hoary Redpoll,BBL
+UPCH,Unidentified Poecile Chickadee,IBP
+VEMA,Veraguan Mango,IBP
+VESO,Vermiculated Screech-Owl,IBP
+WAHO,Wattled Honeyeater,BBL
+WAVI,Warbling Vireo,IBP/BBL
+WBTH,White-breasted Thrasher,IBP
+WCSE,White-collared Seedeater,IBP/BBL
+WESJ,Western Scrub-Jay,BBL
+WFPA,White-fronted Parrot,IBP
+WHIM,Whimbrel,IBP/BBL
+WHST,Whiskered Tern,IBP
+WHTE,White Tern,BBL
+WHTT,White Tern,IBP
+WILL,Willet,IBP/BBL
+WVMY,White-vented Myna,BBL
+YBPA,Yellow-billed Parrot,IBP
+YBRF,Yellow-breasted Flycatcher,IBP
+YCPA,Yellow-crowned Parrot,IBP
+YCRP,Yellow-crowned Parrot,IBP
+YGFI,Yellow-green Finch,IBP
+YHPA,Yellow-headed Parrot,IBP
+YLPA,Yellow-lored Parrot,IBP
+YMFL,Yellow-margined Flycatcher,IBP
+YNPA,Yellow-naped Parrot,IBP
+YTFI,Yellow-thighed Finch,IBP
